@@ -1,0 +1,4 @@
+cd code
+python main.py --dataset porto --grid_num 6 --max_len 0.9 --epsilon 1.0 --re_syn
+
+
